@@ -1,15 +1,22 @@
-dont have time now i am too busy now when i able free i will complete it 
+# Sameer Shah
 
-<h1> <img src="https://raw.githubusercontent.com/AnonymousX1025/AnonymousX1025/master/resources/songs.gif" width="57px"> ᴄᴜʀʀᴇɴᴛʟʏ ᴏɴ sᴘᴏᴛɪғʏ </h1>
+**Full-stack developer** — I build and ship complete products: Android apps on Google Play and SaaS that runs in production.
 
-[<img src="https://novatorem.visualbean.vercel.app/api/spotify" alt="Subaru Spotify" width="75%" />](https://open.spotify.com/user/3147zqots32jqlmaenz5atdkxuem)
+## Shipped
 
-[<img src="https://github.com/phoenix-monarch/phoenix-monarch/blob/master/resources/hr.gif"/>](https://github.com/otterai/)
+| Product | What it is | Where |
+| --- | --- | --- |
+| **Sendkora** | Email deliverability & DMARC monitoring | [sendkora.com](https://sendkora.com) |
+| **AceNova** | AI homework & tutor app | [Google Play](https://play.google.com/store/apps/details?id=com.acenova.app) |
+| **Paprio** | Privacy-first PDF scanner | [Google Play](https://play.google.com/store/apps/details?id=com.paprio.paprio) |
+| **Foilworth** | Android app | [Google Play](https://play.google.com/store/search?q=Foilworth&c=apps) |
 
+## Stack
 
+Flutter · Dart · Android · Play Billing · JavaScript · TypeScript · Node.js · Cloudflare Workers · Vercel · Supabase · Firebase · SPF / DKIM / DMARC
 
-![snake gif](https://github.com/ifeelscam/ifeelscam/blob/output/github-snake-dark.svg)
+## Elsewhere
 
-
-   
- 
+- Portfolio: the site in this repository (`index.html`)
+- GitHub: [@SameerShahDev](https://github.com/SameerShahDev)
+- Location: Ramgarhwa, Bihar, India
